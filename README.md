@@ -1,8 +1,8 @@
-\# PDF Odd Page Remover
+# PDF Odd Page Remover
 
 
 
-\*\*Version 2.1 | Windows Desktop Application\*\*
+**Version 2.1 | Windows Desktop Application**
 
 
 
@@ -14,39 +14,39 @@ Built with Python, the application provides a simple drag-and-drop interface tha
 
 
 
-\## Features
+## Features
 
 
 
-\- Automatically removes odd-numbered pages (1, 3, 5, 7, etc.).
+- Automatically removes odd-numbered pages (1, 3, 5, 7, etc.).
 
-\- Preserves even-numbered pages in their original order.
+- Preserves even-numbered pages in their original order.
 
-\- Supports PDF documents with no hard-coded page count limit.
+- Supports PDF documents with no hard-coded page count limit.
 
-\- Processes both small and large PDF documents.
+- Processes both small and large PDF documents.
 
-\- Simple, user-friendly drag-and-drop interface.
+- Simple, user-friendly drag-and-drop interface.
 
-\- Built-in PDF file browser.
+- Built-in PDF file browser.
 
-\- Real-time processing progress bar and percentage indicator.
+- Real-time processing progress bar and percentage indicator.
 
-\- Background processing to keep the interface responsive.
+- Background processing to keep the interface responsive.
 
-\- Automatically replaces the original PDF upon successful processing.
+- Automatically replaces the original PDF upon successful processing.
 
-\- Quick access to the processed file's folder.
+- Quick access to the processed file's folder.
 
-\- Built-in error handling and processing notifications.
+- Built-in error handling and processing notifications.
 
-\- Completely offline processing with no file uploads or internet connection required.
+- Completely offline processing with no file uploads or internet connection required.
 
-\- Can be compiled into a standalone Windows executable.
+- Can be compiled into a standalone Windows executable.
 
 
 
-\## How It Works
+## How It Works
 
 
 
@@ -74,29 +74,29 @@ There is no hard-coded maximum page count. Processing time and capacity depend o
 
 
 
-> \*\*Important:\*\* The application replaces the original PDF. Always keep a backup if you need to retain the original document.
+> **Important:** The application replaces the original PDF. Always keep a backup if you need to retain the original document.
 
 
 
-\## Installation
+## Installation
 
 
 
-\### Requirements
+### Requirements
 
 
 
-\- Windows 10 or Windows 11
+- Windows 10 or Windows 11
 
-\- Python 3.x
+- Python 3.x
 
-\- pip
+- pip
 
-\- Git (optional)
+- Git (optional)
 
 
 
-\### Clone the Repository
+### Clone the Repository
 
 
 
@@ -110,7 +110,7 @@ cd PDF-remove-odd-page
 
 
 
-\### Install Dependencies
+### Install Dependencies
 
 
 
@@ -122,35 +122,35 @@ py -m pip install pypdf tkinterdnd2
 
 
 
-\### Run the Application
+### Run the Application
 
 
 
 ```bash
 
-py remove\_odd.py
+py remove_odd.py
 
 ```
 
 
 
-\## Usage
+## Usage
 
 
 
-1\. Launch PDF Odd Page Remover.
+1. Launch PDF Odd Page Remover.
 
-2\. Drag and drop a PDF into the application or click \*\*Choose PDF\*\*.
+2. Drag and drop a PDF into the application or click **Choose PDF**.
 
-3\. Processing begins automatically.
+3. Processing begins automatically.
 
-4\. Monitor the progress bar until processing is complete.
+4. Monitor the progress bar until processing is complete.
 
-5\. Click \*\*Open Output Folder\*\* to locate the processed PDF.
+5. Click **Open Output Folder** to locate the processed PDF.
 
 
 
-\## Build a Standalone Windows Executable
+## Build a Standalone Windows Executable
 
 
 
@@ -172,7 +172,7 @@ Build the application:
 
 ```bash
 
-py -m PyInstaller --clean --onefile --noconsole --name remove\_odd --icon icon.ico remove\_odd.py
+py -m PyInstaller --clean --onefile --noconsole --name remove_odd --icon icon.ico remove_odd.py
 
 ```
 
@@ -184,7 +184,7 @@ The compiled executable will be available at:
 
 ```text
 
-dist/remove\_odd.exe
+dist/remove_odd.exe
 
 ```
 
@@ -194,7 +194,7 @@ The standalone executable can run on compatible Windows computers without requir
 
 
 
-\## Technologies
+## Technologies
 
 
 
@@ -214,7 +214,7 @@ The standalone executable can run on compatible Windows computers without requir
 
 
 
-\## Privacy and Security
+## Privacy and Security
 
 
 
@@ -222,47 +222,48 @@ All PDF processing is performed locally on your computer.
 
 
 
-\- No internet connection required for processing.
+- No internet connection required for processing.
 
-\- No external API dependencies.
+- No external API dependencies.
 
-\- No cloud processing.
+- No cloud processing.
 
-\- No document uploads.
+- No document uploads.
 
-\- No user data collection.
+- No user data collection.
 
-\- No account or subscription required.
-
-
-
-\## Version History
+- No account or subscription required.
 
 
 
-\### V2.1
+## Version History
 
 
 
-\- Improved graphical user interface.
-
-\- Increased window size for better status visibility.
-
-\- Integrated progress tracking.
-
-\- Background PDF processing.
-
-\- Improved file selection and drag-and-drop functionality.
-
-\- Processing status and error notifications.
-
-\- Preserved original odd-page removal functionality.
+### V2.1
 
 
 
-\## License
+- Improved graphical user interface.
+
+- Increased window size for better status visibility.
+
+- Integrated progress tracking.
+
+- Background PDF processing.
+
+- Improved file selection and drag-and-drop functionality.
+
+- Processing status and error notifications.
+
+- Preserved original odd-page removal functionality.
+
+
+
+## License
 
 
 
 See the repository for licensing information.
+
 
