@@ -1,0 +1,11 @@
+PDF Odd Page Remover V2.1
+
+Visual-only fix: taller window so bottom status is visible.
+
+From the folder containing remove_odd.py and icon.ico:
+
+py -m PyInstaller --clean --onefile --noconsole --name remove_odd --icon icon.ico remove_odd.py
+
+Find remove_odd.exe in the dist folder.
+
+Note: As before, processing REPLACES the original input PDF. Test with a copy.
