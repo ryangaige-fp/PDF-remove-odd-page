@@ -172,7 +172,7 @@ Build the application:
 
 ```bash
 
-py -m PyInstaller --clean --onefile --noconsole --name remove_odd --icon icon.ico remove_odd.py
+py -m PyInstaller --clean --onedir --noconsole --name remove_odd --icon icon.ico remove_odd.py
 
 ```
 
@@ -184,13 +184,15 @@ The compiled executable will be available at:
 
 ```text
 
-dist/remove_odd.exe
+dist\remove_odd\remove_odd.exe
 
 ```
 
 
 
-The standalone executable can run on compatible Windows computers without requiring a separate Python installation.
+The folder-based application can run on compatible Windows computers without requiring a separate Python installation.
+
+**Important:** If you move or distribute the application, copy the entire `dist\remove_odd` folder, including the `_internal` directory and all supporting files. Do not move `remove_odd.exe` by itself.
 
 
 
