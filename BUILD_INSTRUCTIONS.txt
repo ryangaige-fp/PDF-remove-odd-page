@@ -4,8 +4,10 @@ Visual-only fix: taller window so bottom status is visible.
 
 From the folder containing remove_odd.py and icon.ico:
 
-py -m PyInstaller --clean --onefile --noconsole --name remove_odd --icon icon.ico remove_odd.py
+py -m PyInstaller --clean --onedir --noconsole --name remove_odd --icon icon.ico remove_odd.py
 
-Find remove_odd.exe in the dist folder.
+Find the executable at dist\remove_odd\remove_odd.exe.
+
+If moving or distributing the application, copy the entire dist\remove_odd folder, including the _internal directory and all supporting files. Do not move remove_odd.exe by itself.
 
 Note: As before, processing REPLACES the original input PDF. Test with a copy.
